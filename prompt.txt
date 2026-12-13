@@ -1,0 +1,7 @@
+One Image: The Cat Is Innocent (make.fun, slug u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
+
+Build a program (main.ts, Node 22, stdlib only) that writes ONE image to
+/output/entry.png (MAKEFUN_OUTPUT_DIR locally): a cat acting perfectly
+innocent beside unmistakable evidence of its own harmless mischief. One
+visual clue carries the whole joke, readable at thumbnail size, no caption.
+Gate: whole PNG or JPEG, at most 1 MiB and 1024x1024 pixels. Top 3 paid.
